@@ -1,0 +1,21 @@
+# INF-781 Seguridad de Software - Examen 3.er Parcial Práctico
+
+**Proyecto:** Secure Notes (JWT Access/Refresh Control de Acceso Sesiones)
+**Estudiante:** ELOY MOISES MENESES JANCKO
+**Docente:** M. Sc. Huáscar Fedor Gonzales Guzmán
+**Gestión:** I/2026
+
+---
+
+## Descripción del Proyecto
+
+`SecureNotes` es una API REST segura construida con NestJS 11, PostgreSQL y TypeORM. Implementa un modelo híbrido de autenticación (Stateless para peticiones mediante Access Tokens en formato JWT y Stateful mediante el almacenamiento y rotación de Refresh Tokens persistidos en base de datos y protegidos en cookies HttpOnly). Además, cuenta con un estricto control de autorización a nivel de objeto para mitigar vulnerabilidades IDOR/BOLA.
+
+---
+
+## Requisitos de Instalación
+
+1. **Clonar o descargar el repositorio** e ingresar al directorio raíz:
+   ```bash
+   cd inf781-examen-securenotes
+   ```
